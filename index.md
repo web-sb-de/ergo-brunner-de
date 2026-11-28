@@ -14,17 +14,10 @@ Unser Wissen für Ihre Gesundheit
 --
 -
 -
-## Unsere Leistungen
-Wir unterstützen Menschen dabei, ihren Alltag selbstständig zu meistern nach neurologischen Erkrankungen, im Alter, nach Verletzungen oder Operationen sowie bei seelischen Belastungen.
-Unser Ziel ist es, alltägliche Fähigkeiten zu stärken und Lebensqualität zurückzugeben.
-[Termin vereinbaren](/kontakt/)
--
--
+
 ## Über uns
 Wir sind seit über 20 Jahren in Pocking und Umgebung aktiv und arbeiten als kleines, erfahrenes Team eng zusammen.
 Wir begleiten jede/n individuell und fördern mit Fachwissen und Einfühlungsvermögen Selbstständigkeit und Wohlbefinden.
-### Werde Teil unseres Teams
-[Stellenangebote](/stellenangebote/)
 -
 -
 ## Häufige Fragen zur Ergotherapie
