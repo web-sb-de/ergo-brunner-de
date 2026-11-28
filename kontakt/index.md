@@ -17,10 +17,7 @@ Passauer Str. 32a
 -
 -
 ## Therapie&shy;zeiten
-Montag: 08:00 - 17:00  
-Dienstag: 08:00 - 17:00  
-Mittwoch: 08:00 - 17:00  
-Donnerstag: 08:00 - 17:00  
+Montag bis Donnerstag: 08:00 - 17:00  
 Freitag: 08:00 - 13:00
 -
 -
